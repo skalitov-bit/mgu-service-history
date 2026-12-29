@@ -1,0 +1,59 @@
+{
+  "id": "tobook",
+  "title": "История ТО",
+  "loggingId": "TOBK",
+  "version": "0.1.0",
+  "vendor": "custom",
+  "description": "Стендовая версия для ID7. Чтение истории BMW и добавление одной записи независимого сервиса. На автомобиле не проверено.",
+  "mguHmi": [
+    "ID7"
+  ],
+  "signals": {
+    "com.harman.infotainment.systemfunctions.servicehistory.ServiceHistory": {
+      "_instances": "SystemFunctionsServiceHistoryInst1",
+      "_methods": [
+        "readServiceHistory"
+      ]
+    },
+    "de.bmw.infotainment.vehicle.Vehicle2": {
+      "statusCarSpeed2": "rs"
+    },
+    "com.harman.infotainment.systemfunctions.tasu.tasu.InternalTasu": {
+      "_instances": "SystemFunctionsInternalTasuInst1",
+      "_methods": [
+        "sendTasuRequest"
+      ],
+      "_broadcasts": [
+        "sendTasuResponse"
+      ],
+      "tasuModeStatus": "rs"
+    }
+  },
+  "screens": [
+    {
+      "name": "MAIN",
+      "kind": "canvas",
+      "title": "История ТО",
+      "graphic": "VIEW",
+      "buttons": [
+        [
+          "PREV",
+          "Назад"
+        ],
+        [
+          "NEXT",
+          "Далее"
+        ],
+        [
+          "PICK",
+          "Выбрать"
+        ],
+        [
+          "BACK",
+          "Выйти"
+        ]
+      ]
+    }
+  ],
+  "settings": []
+}

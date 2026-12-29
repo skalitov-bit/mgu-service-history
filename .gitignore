@@ -1,0 +1,7 @@
+dist/
+release/
+__pycache__/
+test-data-*/
+stub-*/
+/*.png
+!/preview.png
